@@ -1,0 +1,31 @@
+{
+  "name": "THall Finance",
+  "identifier": "me.thall.finance.releases",
+  "sourceURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-source.json",
+  "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "THall Finance",
+      "bundleIdentifier": "me.thall.finance",
+      "developerName": "THall",
+      "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
+      "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
+      "version": "0.1.24",
+      "versionDate": "2026-12-27T20:29:04Z",
+      "versionDescription": "Retirement stress tests, monthly forecast inputs, live budget previews, month selection, and account sync progress.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.24/THall-Finance-0.1.24-build26.ipa",
+      "size": 4088918,
+      "versions": [
+        {
+          "version": "0.1.24",
+          "buildVersion": "26",
+          "date": "2026-12-27T20:29:04Z",
+          "localizedDescription": "Retirement stress tests, monthly forecast inputs, live budget previews, month selection, and account sync progress.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.24/THall-Finance-0.1.24-build26.ipa",
+          "size": 4088918,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ]
+}
