@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.27 (build 29)
+## Version 0.1.28 (build 30)
 
-Spend a posted expense from a savings goal in review or transaction details. Choose a funding account, preview the remaining balance and restore or change the deduction. Your changes sync with the website.
+Spend individual parts of a split from different savings goals. Available for goals now reserves cash for goal purchases on credit cards until payments post. Check each funding account to see how much is held.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.27/THall-Finance-0.1.27-build29.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.28/THall-Finance-0.1.28-build30.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `87e070aa3be13071bb19edc69580f0cf2348a80bee7a9d1d43b578069648297d`
+SHA-256  `0cc9237244ced4f3be7a3e0864455a497be1517bdc3017076de4bb0557fe4402`

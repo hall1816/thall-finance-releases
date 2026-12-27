@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.27",
-      "versionDate": "2026-12-27T23:06:10Z",
-      "versionDescription": "Spend a posted expense from a savings goal in review or transaction details. Choose a funding account, preview the remaining balance and restore or change the deduction. Your changes sync with the website.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.27/THall-Finance-0.1.27-build29.ipa",
-      "size": 4333926,
+      "version": "0.1.28",
+      "versionDate": "2026-12-27T23:30:38Z",
+      "versionDescription": "Spend individual parts of a split from different savings goals. Available for goals now reserves cash for goal purchases on credit cards until payments post. Check each funding account to see how much is held.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.28/THall-Finance-0.1.28-build30.ipa",
+      "size": 4351916,
       "versions": [
+        {
+          "version": "0.1.28",
+          "buildVersion": "30",
+          "date": "2026-12-27T23:30:38Z",
+          "localizedDescription": "Spend individual parts of a split from different savings goals. Available for goals now reserves cash for goal purchases on credit cards until payments post. Check each funding account to see how much is held.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.28/THall-Finance-0.1.28-build30.ipa",
+          "size": 4351916,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.27",
           "buildVersion": "29",
