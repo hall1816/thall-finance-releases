@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.25",
-      "versionDate": "2026-12-27T21:37:56Z",
-      "versionDescription": "Review one transaction at a time with quick categories and merchant history. See your category balance and the amount left to budget for the month as you type, even when you clear a plan.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.25/THall-Finance-0.1.25-build27.ipa",
-      "size": 4173184,
+      "version": "0.1.26",
+      "versionDate": "2026-12-27T22:15:50Z",
+      "versionDescription": "Filter the whole review queue by account, category, merchant, tag, date, status, owner, reviewer or goal. Assign a reviewer, link a savings goal and undo a review without losing edits.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.26/THall-Finance-0.1.26-build28.ipa",
+      "size": 4301433,
       "versions": [
+        {
+          "version": "0.1.26",
+          "buildVersion": "28",
+          "date": "2026-12-27T22:15:50Z",
+          "localizedDescription": "Filter the whole review queue by account, category, merchant, tag, date, status, owner, reviewer or goal. Assign a reviewer, link a savings goal and undo a review without losing edits.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.26/THall-Finance-0.1.26-build28.ipa",
+          "size": 4301433,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.25",
           "buildVersion": "27",
