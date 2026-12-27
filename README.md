@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.24 (build 26)
+## Version 0.1.25 (build 27)
 
-Retirement stress tests, monthly forecast inputs, live budget previews, month selection, and account sync progress.
+Review one transaction at a time with quick categories and merchant history. See your category balance and the amount left to budget for the month as you type, even when you clear a plan.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.24/THall-Finance-0.1.24-build26.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.25/THall-Finance-0.1.25-build27.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `f0382a6394784d8da9f9fde33fe21c42c6a7c371a6f5a48cdb862c5de4282aaf`
+SHA-256  `72c07f190cc0fef5ce42debac9cd8829330ba0e4bc78adf9e84cf7797e367c22`

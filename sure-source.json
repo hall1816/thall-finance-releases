@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.24",
-      "versionDate": "2026-12-27T20:29:04Z",
-      "versionDescription": "Retirement stress tests, monthly forecast inputs, live budget previews, month selection, and account sync progress.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.24/THall-Finance-0.1.24-build26.ipa",
-      "size": 4088918,
+      "version": "0.1.25",
+      "versionDate": "2026-12-27T21:37:56Z",
+      "versionDescription": "Review one transaction at a time with quick categories and merchant history. See your category balance and the amount left to budget for the month as you type, even when you clear a plan.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.25/THall-Finance-0.1.25-build27.ipa",
+      "size": 4173184,
       "versions": [
+        {
+          "version": "0.1.25",
+          "buildVersion": "27",
+          "date": "2026-12-27T21:37:56Z",
+          "localizedDescription": "Review one transaction at a time with quick categories and merchant history. See your category balance and the amount left to budget for the month as you type, even when you clear a plan.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.25/THall-Finance-0.1.25-build27.ipa",
+          "size": 4173184,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.24",
           "buildVersion": "26",
