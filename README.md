@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.26 (build 28)
+## Version 0.1.27 (build 29)
 
-Filter the whole review queue by account, category, merchant, tag, date, status, owner, reviewer or goal. Assign a reviewer, link a savings goal and undo a review without losing edits.
+Spend a posted expense from a savings goal in review or transaction details. Choose a funding account, preview the remaining balance and restore or change the deduction. Your changes sync with the website.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.26/THall-Finance-0.1.26-build28.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.27/THall-Finance-0.1.27-build29.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `e070ae477cd37976f7a6882eb4be66f2363fc6e08492dd981da9a41fa564e843`
+SHA-256  `87e070aa3be13071bb19edc69580f0cf2348a80bee7a9d1d43b578069648297d`
