@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.32",
-      "versionDate": "2026-12-28T18:56:03Z",
-      "versionDescription": "Create savings goals without a target amount or date. Link accounts, adjust allocations and follow balances across iPhone and web.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.32/THall-Finance-0.1.32-build34.ipa",
-      "size": 4599350,
+      "version": "0.1.33",
+      "versionDate": "2026-12-28T19:38:32Z",
+      "versionDescription": "Budget now tracks eligible posted investment deposits and shows retirement payroll credits with their offset. View automatic sources and manual corrections across iPhone and web.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.33/THall-Finance-0.1.33-build35.ipa",
+      "size": 4602198,
       "versions": [
+        {
+          "version": "0.1.33",
+          "buildVersion": "35",
+          "date": "2026-12-28T19:38:32Z",
+          "localizedDescription": "Budget now tracks eligible posted investment deposits and shows retirement payroll credits with their offset. View automatic sources and manual corrections across iPhone and web.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.33/THall-Finance-0.1.33-build35.ipa",
+          "size": 4602198,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.32",
           "buildVersion": "34",
