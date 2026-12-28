@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.29 (build 31)
+## Version 0.1.30 (build 32)
 
-See which accounts synced, how many transactions were new or updated and when each sync finished. Choose notifications in Activity, enable private on-device alerts, and share a diagnostics report without balances or account names.
+Activity now checks iPhone push registration and explains what is missing. Use the local test or set up Home Screen web alerts. Native alerts while closed require a matching Apple push profile and server key. A delayed remote test is available when configured.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.29/THall-Finance-0.1.29-build31.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.30/THall-Finance-0.1.30-build32.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `c9f1bea71b85017280bce1852fa798a2932afda0d0b5a9f06d167ef072f9c00c`
+SHA-256  `69b8d80b09dfcfc53f86547c47d6b57f484fe07cdc1a0aa0cc1bdfea5a46545a`

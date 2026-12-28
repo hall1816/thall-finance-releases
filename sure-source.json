@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.29",
-      "versionDate": "2026-12-28T00:25:36Z",
-      "versionDescription": "See which accounts synced, how many transactions were new or updated and when each sync finished. Choose notifications in Activity, enable private on-device alerts, and share a diagnostics report without balances or account names.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.29/THall-Finance-0.1.29-build31.ipa",
-      "size": 4449840,
+      "version": "0.1.30",
+      "versionDate": "2026-12-28T01:34:04Z",
+      "versionDescription": "Activity now checks iPhone push registration and explains what is missing. Use the local test or set up Home Screen web alerts. Native alerts while closed require a matching Apple push profile and server key. A delayed remote test is available when configured.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.30/THall-Finance-0.1.30-build32.ipa",
+      "size": 4485486,
       "versions": [
+        {
+          "version": "0.1.30",
+          "buildVersion": "32",
+          "date": "2026-12-28T01:34:04Z",
+          "localizedDescription": "Activity now checks iPhone push registration and explains what is missing. Use the local test or set up Home Screen web alerts. Native alerts while closed require a matching Apple push profile and server key. A delayed remote test is available when configured.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.30/THall-Finance-0.1.30-build32.ipa",
+          "size": 4485486,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.29",
           "buildVersion": "31",
