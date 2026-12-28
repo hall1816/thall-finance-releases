@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.33 (build 35)
+## Version 0.1.34 (build 36)
 
-Budget now tracks eligible posted investment deposits and shows retirement payroll credits with their offset. View automatic sources and manual corrections across iPhone and web.
+Open Activity in THall Finance from an iPhone web alert. Safari and background checks share alert history to prevent repeats. Background checks can run while locked after the first unlock.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.33/THall-Finance-0.1.33-build35.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.34/THall-Finance-0.1.34-build36.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `9b1bea120c6ca9e41bdb5b642c2a69f017c92782faab7c2f6c4ab8b9df375fef`
+SHA-256  `e7bde6d921e6f66acbe24571d69bf2ba9d80d1a1c888132e4925ca4e7d9cea90`
