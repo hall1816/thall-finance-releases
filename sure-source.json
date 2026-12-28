@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.34",
-      "versionDate": "2026-12-28T20:37:21Z",
-      "versionDescription": "Open Activity in THall Finance from an iPhone web alert. Safari and background checks share alert history to prevent repeats. Background checks can run while locked after the first unlock.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.34/THall-Finance-0.1.34-build36.ipa",
-      "size": 4615356,
+      "version": "0.1.35",
+      "versionDate": "2026-12-28T23:03:56Z",
+      "versionDescription": "Pick Navy, Ivory or Automatic for your Home Screen icon. Members and Receipts match other Settings rows. Schedule a one-minute local test in Activity, then tap the notification to open the app.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.35/THall-Finance-0.1.35-build37.ipa",
+      "size": 4674490,
       "versions": [
+        {
+          "version": "0.1.35",
+          "buildVersion": "37",
+          "date": "2026-12-28T23:03:56Z",
+          "localizedDescription": "Pick Navy, Ivory or Automatic for your Home Screen icon. Members and Receipts match other Settings rows. Schedule a one-minute local test in Activity, then tap the notification to open the app.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.35/THall-Finance-0.1.35-build37.ipa",
+          "size": 4674490,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.34",
           "buildVersion": "36",
