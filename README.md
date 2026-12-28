@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.30 (build 32)
+## Version 0.1.31 (build 33)
 
-Activity now checks iPhone push registration and explains what is missing. Use the local test or set up Home Screen web alerts. Native alerts while closed require a matching Apple push profile and server key. A delayed remote test is available when configured.
+Review student loan balances and payments, compare a My Aid Data file and handle connection verification. Cash flow now includes eligible workplace contributions categorized as Retirement.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.30/THall-Finance-0.1.30-build32.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.31/THall-Finance-0.1.31-build33.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `69b8d80b09dfcfc53f86547c47d6b57f484fe07cdc1a0aa0cc1bdfea5a46545a`
+SHA-256  `b7b167c3ca16e27d53ad5047c41444b6f0a608f1d7fd92affee087a787caf6c9`

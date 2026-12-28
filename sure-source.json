@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.30",
-      "versionDate": "2026-12-28T01:34:04Z",
-      "versionDescription": "Activity now checks iPhone push registration and explains what is missing. Use the local test or set up Home Screen web alerts. Native alerts while closed require a matching Apple push profile and server key. A delayed remote test is available when configured.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.30/THall-Finance-0.1.30-build32.ipa",
-      "size": 4485486,
+      "version": "0.1.31",
+      "versionDate": "2026-12-28T03:06:16Z",
+      "versionDescription": "Review student loan balances and payments, compare a My Aid Data file and handle connection verification. Cash flow now includes eligible workplace contributions categorized as Retirement.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.31/THall-Finance-0.1.31-build33.ipa",
+      "size": 4596569,
       "versions": [
+        {
+          "version": "0.1.31",
+          "buildVersion": "33",
+          "date": "2026-12-28T03:06:16Z",
+          "localizedDescription": "Review student loan balances and payments, compare a My Aid Data file and handle connection verification. Cash flow now includes eligible workplace contributions categorized as Retirement.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.31/THall-Finance-0.1.31-build33.ipa",
+          "size": 4596569,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.30",
           "buildVersion": "32",
