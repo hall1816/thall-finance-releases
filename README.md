@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.31 (build 33)
+## Version 0.1.32 (build 34)
 
-Review student loan balances and payments, compare a My Aid Data file and handle connection verification. Cash flow now includes eligible workplace contributions categorized as Retirement.
+Create savings goals without a target amount or date. Link accounts, adjust allocations and follow balances across iPhone and web.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.31/THall-Finance-0.1.31-build33.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.32/THall-Finance-0.1.32-build34.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `b7b167c3ca16e27d53ad5047c41444b6f0a608f1d7fd92affee087a787caf6c9`
+SHA-256  `ca1adc3d94bc044164807517dfbb2e3c135f0cbd4152982c3a7c0960aeaaf798`

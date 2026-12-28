@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.31",
-      "versionDate": "2026-12-28T03:06:16Z",
-      "versionDescription": "Review student loan balances and payments, compare a My Aid Data file and handle connection verification. Cash flow now includes eligible workplace contributions categorized as Retirement.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.31/THall-Finance-0.1.31-build33.ipa",
-      "size": 4596569,
+      "version": "0.1.32",
+      "versionDate": "2026-12-28T18:56:03Z",
+      "versionDescription": "Create savings goals without a target amount or date. Link accounts, adjust allocations and follow balances across iPhone and web.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.32/THall-Finance-0.1.32-build34.ipa",
+      "size": 4599350,
       "versions": [
+        {
+          "version": "0.1.32",
+          "buildVersion": "34",
+          "date": "2026-12-28T18:56:03Z",
+          "localizedDescription": "Create savings goals without a target amount or date. Link accounts, adjust allocations and follow balances across iPhone and web.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.32/THall-Finance-0.1.32-build34.ipa",
+          "size": 4599350,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.31",
           "buildVersion": "33",
