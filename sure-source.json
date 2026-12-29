@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.38",
-      "versionDate": "2026-12-29T16:17:26Z",
-      "versionDescription": "Track individual student loans, preview payment plans and explore a monthly payoff schedule. Swipe through review cards, categorize reinvestments, and browse budget months with a collapsible calendar. Credits use a deeper green.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.38/THall-Finance-0.1.38-build40.ipa",
-      "size": 4860377,
+      "version": "0.1.39",
+      "versionDate": "2026-12-29T16:49:40Z",
+      "versionDescription": "Review cards follow angled swipes and settle smoothly on release. Swipe right to review or left to skip. If a save fails, your edits stay on the card for retry.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.39/THall-Finance-0.1.39-build41.ipa",
+      "size": 4864431,
       "versions": [
+        {
+          "version": "0.1.39",
+          "buildVersion": "41",
+          "date": "2026-12-29T16:49:40Z",
+          "localizedDescription": "Review cards follow angled swipes and settle smoothly on release. Swipe right to review or left to skip. If a save fails, your edits stay on the card for retry.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.39/THall-Finance-0.1.39-build41.ipa",
+          "size": 4864431,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.38",
           "buildVersion": "40",

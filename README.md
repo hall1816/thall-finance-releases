@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.38 (build 40)
+## Version 0.1.39 (build 41)
 
-Track individual student loans, preview payment plans and explore a monthly payoff schedule. Swipe through review cards, categorize reinvestments, and browse budget months with a collapsible calendar. Credits use a deeper green.
+Review cards follow angled swipes and settle smoothly on release. Swipe right to review or left to skip. If a save fails, your edits stay on the card for retry.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.38/THall-Finance-0.1.38-build40.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.39/THall-Finance-0.1.39-build41.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `918e92ee1dc22b876c68cd81afae88e04b7d7925a7d0b0df83507920307a07f2`
+SHA-256  `dbc600fc06e3b08105b7729b2545b89cd00fc0ed722f7684794c591ba36f6cb8`
