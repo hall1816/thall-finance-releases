@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.41 (build 43)
+## Version 0.1.42 (build 44)
 
-Browse monthly stacks in Spending and Income, tap a month, and expand the color legend. Accounts, reports and transaction rows keep cents. Categories have search, section tabs and saved order. Tap the refresh banner to see each account, new or updated transactions, and connection warnings.
+Open Activity and choose Transaction checks to review possible missing transactions, delayed imports, pending authorizations and duplicate entries. Compare entries, mark a flag as reviewed or reopen it on either device. Alerts are optional.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.41/THall-Finance-0.1.41-build43.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.42/THall-Finance-0.1.42-build44.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `6cff3cb3db42ad0e6fa5b70fe30b5749b5029ad970e24d96a5d3ad0c425a4348`
+SHA-256  `87399fbcf8333c3f6c2af1681ff0e234b680c59e9397d2d34c36f6e771ab6cc8`

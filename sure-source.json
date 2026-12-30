@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.41",
-      "versionDate": "2026-12-30T02:05:06Z",
-      "versionDescription": "Browse monthly stacks in Spending and Income, tap a month, and expand the color legend. Accounts, reports and transaction rows keep cents. Categories have search, section tabs and saved order. Tap the refresh banner to see each account, new or updated transactions, and connection warnings.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.41/THall-Finance-0.1.41-build43.ipa",
-      "size": 5227817,
+      "version": "0.1.42",
+      "versionDate": "2026-12-30T15:37:07Z",
+      "versionDescription": "Open Activity and choose Transaction checks to review possible missing transactions, delayed imports, pending authorizations and duplicate entries. Compare entries, mark a flag as reviewed or reopen it on either device. Alerts are optional.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.42/THall-Finance-0.1.42-build44.ipa",
+      "size": 5283611,
       "versions": [
+        {
+          "version": "0.1.42",
+          "buildVersion": "44",
+          "date": "2026-12-30T15:37:07Z",
+          "localizedDescription": "Open Activity and choose Transaction checks to review possible missing transactions, delayed imports, pending authorizations and duplicate entries. Compare entries, mark a flag as reviewed or reopen it on either device. Alerts are optional.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.42/THall-Finance-0.1.42-build44.ipa",
+          "size": 5283611,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.41",
           "buildVersion": "43",
