@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.40",
-      "versionDate": "2026-12-30T01:18:01Z",
-      "versionDescription": "Explore balances and history by account type, return to any tab’s home with a tap, and choose whole-dollar summaries or cents. Transaction amounts stay exact. Reports add custom dates, quarterly and all-time ranges, cash flow timelines, treemaps, owners and Fixed or Flexible tags.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.40/THall-Finance-0.1.40-build42.ipa",
-      "size": 5046324,
+      "version": "0.1.41",
+      "versionDate": "2026-12-30T02:05:06Z",
+      "versionDescription": "Browse monthly stacks in Spending and Income, tap a month, and expand the color legend. Accounts, reports and transaction rows keep cents. Categories have search, section tabs and saved order. Tap the refresh banner to see each account, new or updated transactions, and connection warnings.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.41/THall-Finance-0.1.41-build43.ipa",
+      "size": 5227817,
       "versions": [
+        {
+          "version": "0.1.41",
+          "buildVersion": "43",
+          "date": "2026-12-30T02:05:06Z",
+          "localizedDescription": "Browse monthly stacks in Spending and Income, tap a month, and expand the color legend. Accounts, reports and transaction rows keep cents. Categories have search, section tabs and saved order. Tap the refresh banner to see each account, new or updated transactions, and connection warnings.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.41/THall-Finance-0.1.41-build43.ipa",
+          "size": 5227817,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.40",
           "buildVersion": "42",
