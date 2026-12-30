@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.39 (build 41)
+## Version 0.1.40 (build 42)
 
-Review cards follow angled swipes and settle smoothly on release. Swipe right to review or left to skip. If a save fails, your edits stay on the card for retry.
+Explore balances and history by account type, return to any tab’s home with a tap, and choose whole-dollar summaries or cents. Transaction amounts stay exact. Reports add custom dates, quarterly and all-time ranges, cash flow timelines, treemaps, owners and Fixed or Flexible tags.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.39/THall-Finance-0.1.39-build41.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.40/THall-Finance-0.1.40-build42.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `dbc600fc06e3b08105b7729b2545b89cd00fc0ed722f7684794c591ba36f6cb8`
+SHA-256  `313523a28cffec07c4dd44f8294b66eaebda486664b4904039d5159b279a6043`

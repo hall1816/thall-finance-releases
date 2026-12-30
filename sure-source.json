@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.39",
-      "versionDate": "2026-12-29T16:49:40Z",
-      "versionDescription": "Review cards follow angled swipes and settle smoothly on release. Swipe right to review or left to skip. If a save fails, your edits stay on the card for retry.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.39/THall-Finance-0.1.39-build41.ipa",
-      "size": 4864431,
+      "version": "0.1.40",
+      "versionDate": "2026-12-30T01:18:01Z",
+      "versionDescription": "Explore balances and history by account type, return to any tab’s home with a tap, and choose whole-dollar summaries or cents. Transaction amounts stay exact. Reports add custom dates, quarterly and all-time ranges, cash flow timelines, treemaps, owners and Fixed or Flexible tags.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.40/THall-Finance-0.1.40-build42.ipa",
+      "size": 5046324,
       "versions": [
+        {
+          "version": "0.1.40",
+          "buildVersion": "42",
+          "date": "2026-12-30T01:18:01Z",
+          "localizedDescription": "Explore balances and history by account type, return to any tab’s home with a tap, and choose whole-dollar summaries or cents. Transaction amounts stay exact. Reports add custom dates, quarterly and all-time ranges, cash flow timelines, treemaps, owners and Fixed or Flexible tags.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.40/THall-Finance-0.1.40-build42.ipa",
+          "size": 5046324,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.39",
           "buildVersion": "41",
