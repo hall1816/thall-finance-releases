@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.42 (build 44)
+## Version 0.1.43 (build 45)
 
-Open Activity and choose Transaction checks to review possible missing transactions, delayed imports, pending authorizations and duplicate entries. Compare entries, mark a flag as reviewed or reopen it on either device. Alerts are optional.
+Open Reports → Forecasting → Retirement & debt to compare loan payoff schedules and run 5,000 retirement scenarios. Choose Hidden, Visible or Both in transaction filters. Income remaining now stops at zero when earnings exceed plan.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.42/THall-Finance-0.1.42-build44.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.43/THall-Finance-0.1.43-build45.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `87399fbcf8333c3f6c2af1681ff0e234b680c59e9397d2d34c36f6e771ab6cc8`
+SHA-256  `c889e9b63d63570aca3a902c53e71bfcb8bfdd70d80580d023332d1e189fc91f`

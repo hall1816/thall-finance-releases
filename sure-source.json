@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.42",
-      "versionDate": "2026-12-30T15:37:07Z",
-      "versionDescription": "Open Activity and choose Transaction checks to review possible missing transactions, delayed imports, pending authorizations and duplicate entries. Compare entries, mark a flag as reviewed or reopen it on either device. Alerts are optional.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.42/THall-Finance-0.1.42-build44.ipa",
-      "size": 5283611,
+      "version": "0.1.43",
+      "versionDate": "2026-12-30T16:19:56Z",
+      "versionDescription": "Open Reports → Forecasting → Retirement & debt to compare loan payoff schedules and run 5,000 retirement scenarios. Choose Hidden, Visible or Both in transaction filters. Income remaining now stops at zero when earnings exceed plan.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.43/THall-Finance-0.1.43-build45.ipa",
+      "size": 5357634,
       "versions": [
+        {
+          "version": "0.1.43",
+          "buildVersion": "45",
+          "date": "2026-12-30T16:19:56Z",
+          "localizedDescription": "Open Reports → Forecasting → Retirement & debt to compare loan payoff schedules and run 5,000 retirement scenarios. Choose Hidden, Visible or Both in transaction filters. Income remaining now stops at zero when earnings exceed plan.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.43/THall-Finance-0.1.43-build45.ipa",
+          "size": 5357634,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.42",
           "buildVersion": "44",
