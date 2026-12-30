@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.43",
-      "versionDate": "2026-12-30T16:19:56Z",
-      "versionDescription": "Open Reports → Forecasting → Retirement & debt to compare loan payoff schedules and run 5,000 retirement scenarios. Choose Hidden, Visible or Both in transaction filters. Income remaining now stops at zero when earnings exceed plan.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.43/THall-Finance-0.1.43-build45.ipa",
-      "size": 5357634,
+      "version": "0.1.44",
+      "versionDate": "2026-12-30T18:05:57Z",
+      "versionDescription": "Dashboard and Budget now share one summary layout. Colors, cards, menus and selectors are more consistent across light and dark mode. Accounts offers a retry if a chart loads without its account details.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.44/THall-Finance-0.1.44-build46.ipa",
+      "size": 5351828,
       "versions": [
+        {
+          "version": "0.1.44",
+          "buildVersion": "46",
+          "date": "2026-12-30T18:05:57Z",
+          "localizedDescription": "Dashboard and Budget now share one summary layout. Colors, cards, menus and selectors are more consistent across light and dark mode. Accounts offers a retry if a chart loads without its account details.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.44/THall-Finance-0.1.44-build46.ipa",
+          "size": 5351828,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.43",
           "buildVersion": "45",
