@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.44",
-      "versionDate": "2026-12-30T18:05:57Z",
-      "versionDescription": "Dashboard and Budget now share one summary layout. Colors, cards, menus and selectors are more consistent across light and dark mode. Accounts offers a retry if a chart loads without its account details.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.44/THall-Finance-0.1.44-build46.ipa",
-      "size": 5351828,
+      "version": "0.1.45",
+      "versionDate": "2026-12-31T21:55:14Z",
+      "versionDescription": "Swipe across Net Worth to see Assets and Liabilities. Choose a date range from the card menu. The Dashboard adds a review calendar, transaction search, goal changes and investment movers. Investments now shows portfolio performance, allocation, grouped holdings and account filters, with labeled ETF comparisons when price history is available.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.45/THall-Finance-0.1.45-build47.ipa",
+      "size": 5679725,
       "versions": [
+        {
+          "version": "0.1.45",
+          "buildVersion": "47",
+          "date": "2026-12-31T21:55:14Z",
+          "localizedDescription": "Swipe across Net Worth to see Assets and Liabilities. Choose a date range from the card menu. The Dashboard adds a review calendar, transaction search, goal changes and investment movers. Investments now shows portfolio performance, allocation, grouped holdings and account filters, with labeled ETF comparisons when price history is available.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.45/THall-Finance-0.1.45-build47.ipa",
+          "size": 5679725,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.44",
           "buildVersion": "46",
