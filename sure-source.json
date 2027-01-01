@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.45",
-      "versionDate": "2026-12-31T21:55:14Z",
-      "versionDescription": "Swipe across Net Worth to see Assets and Liabilities. Choose a date range from the card menu. The Dashboard adds a review calendar, transaction search, goal changes and investment movers. Investments now shows portfolio performance, allocation, grouped holdings and account filters, with labeled ETF comparisons when price history is available.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.45/THall-Finance-0.1.45-build47.ipa",
-      "size": 5679725,
+      "version": "0.1.46",
+      "versionDate": "2027-01-01T16:42:07Z",
+      "versionDescription": "A coordinated navy, ivory and blue theme across the app. Refresh arrows spin during account sync. Budget shows what is left to fund for planned goals and counts pending purchases. Transfer categories stay out of Cash Flow, and expense credits reduce spending.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.46/THall-Finance-0.1.46-build48.ipa",
+      "size": 5678827,
       "versions": [
+        {
+          "version": "0.1.46",
+          "buildVersion": "48",
+          "date": "2027-01-01T16:42:07Z",
+          "localizedDescription": "A coordinated navy, ivory and blue theme across the app. Refresh arrows spin during account sync. Budget shows what is left to fund for planned goals and counts pending purchases. Transfer categories stay out of Cash Flow, and expense credits reduce spending.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.46/THall-Finance-0.1.46-build48.ipa",
+          "size": 5678827,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.45",
           "buildVersion": "47",
