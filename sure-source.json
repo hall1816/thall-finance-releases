@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.46",
-      "versionDate": "2027-01-01T16:42:07Z",
-      "versionDescription": "A coordinated navy, ivory and blue theme across the app. Refresh arrows spin during account sync. Budget shows what is left to fund for planned goals and counts pending purchases. Transfer categories stay out of Cash Flow, and expense credits reduce spending.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.46/THall-Finance-0.1.46-build48.ipa",
-      "size": 5678827,
+      "version": "0.1.47",
+      "versionDate": "2027-01-01T21:38:24Z",
+      "versionDescription": "Fixed the vertical stripe that could appear when Dashboard failed to load. You can now retry or open Settings from that screen. If none of your selected widgets have data to show, you can customize the Dashboard directly.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.47/THall-Finance-0.1.47-build49.ipa",
+      "size": 5686055,
       "versions": [
+        {
+          "version": "0.1.47",
+          "buildVersion": "49",
+          "date": "2027-01-01T21:38:24Z",
+          "localizedDescription": "Fixed the vertical stripe that could appear when Dashboard failed to load. You can now retry or open Settings from that screen. If none of your selected widgets have data to show, you can customize the Dashboard directly.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.47/THall-Finance-0.1.47-build49.ipa",
+          "size": 5686055,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.46",
           "buildVersion": "48",

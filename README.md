@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.46 (build 48)
+## Version 0.1.47 (build 49)
 
-A coordinated navy, ivory and blue theme across the app. Refresh arrows spin during account sync. Budget shows what is left to fund for planned goals and counts pending purchases. Transfer categories stay out of Cash Flow, and expense credits reduce spending.
+Fixed the vertical stripe that could appear when Dashboard failed to load. You can now retry or open Settings from that screen. If none of your selected widgets have data to show, you can customize the Dashboard directly.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.46/THall-Finance-0.1.46-build48.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.47/THall-Finance-0.1.47-build49.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `c988379630257ef9cd512c6b78428ba1e0a087d26102e89ab7fa076d77254e38`
+SHA-256  `7b777fac72692970dff56d4317efa390ec9b155c6dd8a37d5b6db0bbe87a3189`
