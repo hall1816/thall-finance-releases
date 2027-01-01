@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.47",
-      "versionDate": "2027-01-01T21:38:24Z",
-      "versionDescription": "Fixed the vertical stripe that could appear when Dashboard failed to load. You can now retry or open Settings from that screen. If none of your selected widgets have data to show, you can customize the Dashboard directly.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.47/THall-Finance-0.1.47-build49.ipa",
-      "size": 5686055,
+      "version": "0.1.48",
+      "versionDate": "2027-01-01T22:41:53Z",
+      "versionDescription": "Dashboard cards now load independently and retry temporary connection errors. Clearing a fixed goal allocation works like entering zero. Choose category, group and income alerts in Activity, then customize your badge, sound and Lock Screen previews. Display & Navigation explains how to follow the Home Screen appearance or keep a dark navy icon.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.48/THall-Finance-0.1.48-build50.ipa",
+      "size": 5795986,
       "versions": [
+        {
+          "version": "0.1.48",
+          "buildVersion": "50",
+          "date": "2027-01-01T22:41:53Z",
+          "localizedDescription": "Dashboard cards now load independently and retry temporary connection errors. Clearing a fixed goal allocation works like entering zero. Choose category, group and income alerts in Activity, then customize your badge, sound and Lock Screen previews. Display & Navigation explains how to follow the Home Screen appearance or keep a dark navy icon.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.48/THall-Finance-0.1.48-build50.ipa",
+          "size": 5795986,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.47",
           "buildVersion": "49",
