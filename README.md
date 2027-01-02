@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.48 (build 50)
+## Version 0.1.49 (build 51)
 
-Dashboard cards now load independently and retry temporary connection errors. Clearing a fixed goal allocation works like entering zero. Choose category, group and income alerts in Activity, then customize your badge, sound and Lock Screen previews. Display & Navigation explains how to follow the Home Screen appearance or keep a dark navy icon.
+Fixes a Dashboard issue that could bring back the same warning after tapping Try again. In-progress updates can finish when you switch screens. A retry shows its progress and keeps only the sections that still need attention.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.48/THall-Finance-0.1.48-build50.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.49/THall-Finance-0.1.49-build51.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `7dba0749ef5966826a6f0901852448bee0c53d78194478225c492e514d418559`
+SHA-256  `e42f59597a5b4cefad3bf201034a25cccee3c640d2e4feaf020b39d06c08a9ac`

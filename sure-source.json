@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.48",
-      "versionDate": "2027-01-01T22:41:53Z",
-      "versionDescription": "Dashboard cards now load independently and retry temporary connection errors. Clearing a fixed goal allocation works like entering zero. Choose category, group and income alerts in Activity, then customize your badge, sound and Lock Screen previews. Display & Navigation explains how to follow the Home Screen appearance or keep a dark navy icon.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.48/THall-Finance-0.1.48-build50.ipa",
-      "size": 5795986,
+      "version": "0.1.49",
+      "versionDate": "2027-01-02T01:35:43Z",
+      "versionDescription": "Fixes a Dashboard issue that could bring back the same warning after tapping Try again. In-progress updates can finish when you switch screens. A retry shows its progress and keeps only the sections that still need attention.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.49/THall-Finance-0.1.49-build51.ipa",
+      "size": 5798991,
       "versions": [
+        {
+          "version": "0.1.49",
+          "buildVersion": "51",
+          "date": "2027-01-02T01:35:43Z",
+          "localizedDescription": "Fixes a Dashboard issue that could bring back the same warning after tapping Try again. In-progress updates can finish when you switch screens. A retry shows its progress and keeps only the sections that still need attention.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.49/THall-Finance-0.1.49-build51.ipa",
+          "size": 5798991,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.48",
           "buildVersion": "50",
