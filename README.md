@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.52 (build 54)
+## Version 0.1.53 (build 55)
 
-The Dashboard bell now shows a small, solid dot for unread alerts. The exact count is still available to VoiceOver. The Glass tab bar row in Display matches the other settings in light and dark mode.
+Categories that share a budget now match their group’s background in light and dark mode. Budget amounts and spending calculations are unchanged.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.52/THall-Finance-0.1.52-build54.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.53/THall-Finance-0.1.53-build55.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `2fbb3ac34eee64ed22a464190ebf19701fa5c2829cb49d9d182fccc1142a3316`
+SHA-256  `b9621f3eae348069aa4d6b520ed8b75f65f6036e1d7798dda205d5acda81e3fe`

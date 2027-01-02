@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.52",
-      "versionDate": "2027-01-02T03:55:17Z",
-      "versionDescription": "The Dashboard bell now shows a small, solid dot for unread alerts. The exact count is still available to VoiceOver. The Glass tab bar row in Display matches the other settings in light and dark mode.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.52/THall-Finance-0.1.52-build54.ipa",
-      "size": 5801042,
+      "version": "0.1.53",
+      "versionDate": "2027-01-02T04:26:28Z",
+      "versionDescription": "Categories that share a budget now match their group’s background in light and dark mode. Budget amounts and spending calculations are unchanged.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.53/THall-Finance-0.1.53-build55.ipa",
+      "size": 5799159,
       "versions": [
+        {
+          "version": "0.1.53",
+          "buildVersion": "55",
+          "date": "2027-01-02T04:26:28Z",
+          "localizedDescription": "Categories that share a budget now match their group’s background in light and dark mode. Budget amounts and spending calculations are unchanged.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.53/THall-Finance-0.1.53-build55.ipa",
+          "size": 5799159,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.52",
           "buildVersion": "54",
