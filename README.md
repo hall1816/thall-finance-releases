@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.50 (build 52)
+## Version 0.1.51 (build 53)
 
-Today’s date on the Dashboard now has a single circular highlight in light and dark mode. Review markers on other dates are unchanged.
+Home Screen icon choices stay selected after iOS confirms a change. Tap any option again to reapply it, including Automatic.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.50/THall-Finance-0.1.50-build52.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.51/THall-Finance-0.1.51-build53.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `00b003ad1a2db52d4648386ebd12e8c099e4b349f33c835dd556a93eff04f78a`
+SHA-256  `24476e3663965c23e4c760a8d7826f34cafc83f3c3c9addaa52eeaab473df2e2`

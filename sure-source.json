@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.50",
-      "versionDate": "2027-01-02T01:55:37Z",
-      "versionDescription": "Today’s date on the Dashboard now has a single circular highlight in light and dark mode. Review markers on other dates are unchanged.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.50/THall-Finance-0.1.50-build52.ipa",
-      "size": 5799411,
+      "version": "0.1.51",
+      "versionDate": "2027-01-02T03:07:19Z",
+      "versionDescription": "Home Screen icon choices stay selected after iOS confirms a change. Tap any option again to reapply it, including Automatic.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.51/THall-Finance-0.1.51-build53.ipa",
+      "size": 5803560,
       "versions": [
+        {
+          "version": "0.1.51",
+          "buildVersion": "53",
+          "date": "2027-01-02T03:07:19Z",
+          "localizedDescription": "Home Screen icon choices stay selected after iOS confirms a change. Tap any option again to reapply it, including Automatic.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.51/THall-Finance-0.1.51-build53.ipa",
+          "size": 5803560,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.50",
           "buildVersion": "52",
