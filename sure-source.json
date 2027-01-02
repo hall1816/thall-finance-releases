@@ -10,12 +10,21 @@
       "developerName": "THall",
       "iconURL": "https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/icon.png",
       "localizedDescription": "THall Finance for iPhone. Requires an authorized Sure account.",
-      "version": "0.1.51",
-      "versionDate": "2027-01-02T03:07:19Z",
-      "versionDescription": "Home Screen icon choices stay selected after iOS confirms a change. Tap any option again to reapply it, including Automatic.",
-      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.51/THall-Finance-0.1.51-build53.ipa",
-      "size": 5803560,
+      "version": "0.1.52",
+      "versionDate": "2027-01-02T03:55:17Z",
+      "versionDescription": "The Dashboard bell now shows a small, solid dot for unread alerts. The exact count is still available to VoiceOver. The Glass tab bar row in Display matches the other settings in light and dark mode.",
+      "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.52/THall-Finance-0.1.52-build54.ipa",
+      "size": 5801042,
       "versions": [
+        {
+          "version": "0.1.52",
+          "buildVersion": "54",
+          "date": "2027-01-02T03:55:17Z",
+          "localizedDescription": "The Dashboard bell now shows a small, solid dot for unread alerts. The exact count is still available to VoiceOver. The Glass tab bar row in Display matches the other settings in light and dark mode.",
+          "downloadURL": "https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.52/THall-Finance-0.1.52-build54.ipa",
+          "size": 5801042,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.51",
           "buildVersion": "53",
