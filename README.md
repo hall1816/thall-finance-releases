@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/hall1816/thall-finance-releases/main/sure-sour
 
 Refresh this source in Feather for updates. No VPN is required to download.
 
-## Version 0.1.49 (build 51)
+## Version 0.1.50 (build 52)
 
-Fixes a Dashboard issue that could bring back the same warning after tapping Try again. In-progress updates can finish when you switch screens. A retry shows its progress and keeps only the sections that still need attention.
+Today’s date on the Dashboard now has a single circular highlight in light and dark mode. Review markers on other dates are unchanged.
 
-[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.49/THall-Finance-0.1.49-build51.ipa) · Requires iOS 26.0 or later.
+[Download the unsigned IPA](https://github.com/hall1816/thall-finance-releases/releases/download/v0.1.50/THall-Finance-0.1.50-build52.ipa) · Requires iOS 26.0 or later.
 Use your own signing certificate. Access to financial data requires a separate authorized account.
 
-SHA-256  `e42f59597a5b4cefad3bf201034a25cccee3c640d2e4feaf020b39d06c08a9ac`
+SHA-256  `00b003ad1a2db52d4648386ebd12e8c099e4b349f33c835dd556a93eff04f78a`
